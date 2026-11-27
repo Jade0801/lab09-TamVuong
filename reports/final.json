@@ -1,0 +1,89 @@
+{
+  "largest_training_size": 400,
+  "seed": 0,
+  "split_sizes": {
+    "train": 720,
+    "val": 240,
+    "test": 240
+  },
+  "final_method": "ft_full",
+  "saved_model": "ft_full",
+  "settings": {
+    "head_only": {
+      "learning_rate": 0.001,
+      "epochs": 6
+    },
+    "full": {
+      "learning_rate": 5e-05,
+      "epochs": 5
+    }
+  },
+  "validation": {
+    "ft_full": {
+      "mean": 0.9055555555555556,
+      "min": 0.8958333333333334,
+      "max": 0.9208333333333333
+    },
+    "ft_head_only": {
+      "mean": 0.8347222222222223,
+      "min": 0.8125,
+      "max": 0.8625
+    },
+    "majority": {
+      "mean": 0.2875,
+      "min": 0.2875,
+      "max": 0.2875
+    },
+    "tfidf": {
+      "mean": 0.8402777777777777,
+      "min": 0.8166666666666667,
+      "max": 0.8541666666666666
+    }
+  },
+  "test": {
+    "majority": {
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.11290322580645161
+    },
+    "tfidf": {
+      "accuracy": 0.8708333333333333,
+      "macro_f1": 0.8688108931386376
+    },
+    "ft_head_only": {
+      "accuracy": 0.8125,
+      "macro_f1": 0.8147436856654564
+    },
+    "ft_full": {
+      "accuracy": 0.9041666666666667,
+      "macro_f1": 0.9029438429003412
+    }
+  },
+  "own_messages": {
+    "majority": {
+      "accuracy": 0.25,
+      "macro_f1": 0.1,
+      "n": 40
+    },
+    "tfidf": {
+      "accuracy": 0.85,
+      "macro_f1": 0.8484848484848485,
+      "n": 40
+    },
+    "ft_head_only": {
+      "accuracy": 0.825,
+      "macro_f1": 0.8255980861244019,
+      "n": 40
+    },
+    "ft_full": {
+      "accuracy": 0.875,
+      "macro_f1": 0.8773182957393484,
+      "n": 40
+    }
+  },
+  "label_order": [
+    "billing",
+    "bike_fault",
+    "station",
+    "account"
+  ]
+}
