@@ -1,7 +1,7 @@
 # Lakeshore Ticket Sorter: fine-tuning against a baseline
 
 Model: https://huggingface.co/Jade0801/lakeshore-ticket-sorter
-Space: not deployed (the instructor allowed skipping the Gradio Space, see Publishing)
+Space: not deployed
 
 ## What it does
 
