@@ -1,0 +1,14 @@
+# caches and environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/
+
+# the saved model is about 250 MB: recreate it with run_experiments.py
+model/
+model_quick/
+
+# throw-away smoke-test output (reports/ itself must stay committed)
+reports_quick/

@@ -1,0 +1,4 @@
+-r requirements.txt
+# TODO: pin these two as well (pip freeze | grep -i -E "^(pytest|ruff)==")
+pytest
+ruff
