@@ -1,0 +1,41 @@
+text,label
+why did you take money from my card two times for one trip,billing
+"Hello, I just checked my bank app and there is a charge from you for $18 that I cannot explain. I only rode once this month and it was under ten minutes. Can someone explain what this is and send the money back?",billing
+refund please. wrong amount,billing
+My annual membership renewed at a higher price than last year and nobody emailed me about it. I would like to know why.,billing
+I was bileld for a day pass even though I already have a monthly plan,billing
+the payment for my ride is still pending on my credit card after 5 days,billing
+"I closed my membership in June, yet there is another payment on my visa. Please stop charging me.",billing
+"Extra fee for keeping the bike too long?? I docked it on time, I have the screenshot.",billing
+Can I get a copy of the receipts for all my rides in October? The totals look off to me and I want to compare.,billing
+"You charged my old card and not the new one I added, now my bank is flagging it as a duplicate payment.",billing
+front wheel is bent,bike_fault
+The handlebars were loose when I picked up the bike near the park and I almost lost control turning a corner. Someone should look at it before another person gets hurt.,bike_fault
+tire is flat again,bike_fault
+bike keeps skipping gears when I pedal uphill,bike_fault
+The lights does not turn on at all and it was already dark,bike_fault
+"I think the brake cable is about to snap, it looks frayed",bike_fault
+chane fell off twice in five minutes,bike_fault
+"Seat is way too wobbly, cannot be adjusted, the clamp is cracked.",bike_fault
+pedal is spinning freely without moving the wheel,bike_fault
+There was a strange grinding noise from the back wheel the whole ride and the bike felt like it was dragging. I stopped and walked the last bit.,bike_fault
+no free docks near the library,station
+"I tried to return my bike at the stand by the ferry terminal for ten minutes but the green light never came on, so I left it leaning on the rack and I hope I will not be charged for it.",station
+kiosk is dead,station
+Every bike at the station by city hall was gone at 8am again. Could you put more there?,station
+the screen at the dock keeps saying error and won't let me start a rental,station
+"Station near the university is totaly full, had to ride 15 minutes to find an open spot.",station
+"dock number 6 is jammed, bike doesn't come out",station
+The map in the app says there are 4 bikes at the corner but the rack is empty.,station
+payment terminal at the harbour stand is not responding,station
+"there is never anything to rent by the subway entrance in the evening, can this be fixed?",station
+cant sign in,account
+"I updated my phone and now the app logs me out every time I open it, I tried reinstalling twice and it is still the same.",account
+please update my home address on file,account
+How do I add a second payment card to my profile?,account
+my password reset link expired before I could use it,account
+"I registerd with the wrong email, can you move my membership to my new one?",account
+I want to close my profile and have my personal information erased. What are the steps?,account
+Two-factor code text never comes to my phone anymore since I changed provider.,account
+membership status says inactive but I paid last week,account
+Is it possible to put my family on one shared plan instead of three separate ones? I'd like details about the options.,account
