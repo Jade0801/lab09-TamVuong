@@ -1,7 +1,7 @@
 # Lakeshore Ticket Sorter: fine-tuning against a baseline
 
 Model: https://huggingface.co/Jade0801/lakeshore-ticket-sorter
-Space: not deployed
+Space: none, fallback used because my Hugging Face account is newer than 30 days and could not create a free ZeroGPU Space.
 
 ## What it does
 
@@ -144,15 +144,15 @@ hf auth login                      # on my own computer; no token is stored in a
 python publish.py --username Jade0801
 ```
 
-`publish.py` uploads `model/` (with its model card) to a public model repository on the
-Hugging Face Hub. The model weights are not committed to GitHub (`model/` is in
-`.gitignore`); `python run_experiments.py` recreates them.
+publish.py uploads model/ (with its model card) to a public model repository on the
+Hugging Face Hub (https://huggingface.co/Jade0801/lakeshore-ticket-sorter). The model
+weights are not committed to GitHub (model/ is in .gitignore); python run_experiments.py
+recreates them.
 
-The instructor allowed skipping the Gradio Space for this lab, so the Space is **not
-deployed**. The files for it are still in `space/`, and `python publish.py --username
-Jade0801 --with-space` would deploy it from an account that can run Spaces. The
-same app runs locally with `python app.py`.
-
+Space: none, fallback used because my Hugging Face account is newer than 30 days and could
+not create a free ZeroGPU Space. To run the app from the published Hub model instead of a
+local folder, set MODEL="Jade0801/lakeshore-ticket-sorter" and run python app.py.
+Demo video: https://drive.google.com/file/d/1qdn8f51Oo236_BYDwplZSGc9HPnD72Ca/view?usp=sharing
 ## Tests
 
 `python -m pytest` runs 15 test functions (17 test cases) in `tests/`: the split sizes
